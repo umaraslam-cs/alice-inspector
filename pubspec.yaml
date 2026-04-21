@@ -1,0 +1,20 @@
+name: flutter_alice
+description: Alice is an HTTP Inspector tool which helps debugging http requests. It catches and stores http requests and responses, which can be viewed via simple UI.
+version: 2.0.1
+homepage: https://github.com/hautvfami/flutter-alice
+
+environment:
+  sdk: '>=2.15.0 <3.0.0'
+  flutter: '>=2.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  http: '>=1.5.0'
+  dio: '>=5.9.0'
+#  chopper: '>=7.0.6'
+  overlay_support: '>=2.1.0'
+  share_plus: '>=12.0.0'
+  rxdart: '>=0.28.0'
+  fab_circular_menu_plus: ^0.0.3
+  # flutter_json: ^0.0.5
